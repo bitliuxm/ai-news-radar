@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T14:28:42.820918Z",
+  "generated_at": "2026-12-20T16:07:33.970346Z",
   "merge_strategy": "url_or_title_similarity_v0_6",
   "total_events": 15,
   "events": [
@@ -40,7 +40,7 @@
     },
     {
       "story_id": "story_c79279cb8d95",
-      "item_id": "2781e0de5e3f0b46f6fc29ffc1d24081ac7c8433",
+      "item_id": "fe1358d97711706ebd28772def715f426e176aa7",
       "merged_into": "story_c79279cb8d95",
       "reason": "canonical_url",
       "similarity": 1.0
