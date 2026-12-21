@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T17:58:04.136767Z",
+  "generated_at": "2026-12-21T22:03:04.524093Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -135,15 +135,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.917,
-      "importance": 0.917,
-      "importance_score": 0.917,
+      "score": 0.9072,
+      "importance": 0.9072,
+      "importance_score": 0.9072,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9443,
+        "recency": 0.8902,
         "story_heat": 0.75
       },
       "category": "official",
@@ -171,7 +171,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-21T18:02:53.510396Z"
+        "scored_at": "2026-12-21T22:07:02.121990Z"
       }
     },
     {
@@ -219,15 +219,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8659,
-      "importance": 0.8659,
-      "importance_score": 0.8659,
+      "score": 0.8557,
+      "importance": 0.8557,
+      "importance_score": 0.8557,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.99,
-        "recency": 0.9882,
+        "recency": 0.9316,
         "story_heat": 0.0
       },
       "category": "official",
@@ -254,90 +254,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-21T18:02:53.510396Z"
-      }
-    },
-    {
-      "story_id": "story_0fd2b8b9d616",
-      "title": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版 / GPT-Ada is now in private preview for GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
-      "primary_url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "e90f481c833e0b5c44ef56662d07fb98a300f50c",
-          "title": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版 / GPT-Ada is now in private preview for GitHub Copilot",
-          "title_zh": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版",
-          "title_en": "GPT-Ada is now in private preview for GitHub Copilot",
-          "title_original": "GPT-Ada is now in private preview for GitHub Copilot",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-21T14:43:59Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "e90f481c833e0b5c44ef56662d07fb98a300f50c",
-          "title": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版 / GPT-Ada is now in private preview for GitHub Copilot",
-          "title_zh": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版",
-          "title_en": "GPT-Ada is now in private preview for GitHub Copilot",
-          "title_original": "GPT-Ada is now in private preview for GitHub Copilot",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-21T14:43:59Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8518,
-      "importance": 0.8518,
-      "importance_score": 0.8518,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.9544,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-21T14:43:59Z",
-      "latest_at": "2026-12-21T14:43:59Z",
-      "primary_item": {
-        "id": "e90f481c833e0b5c44ef56662d07fb98a300f50c",
-        "title": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版 / GPT-Ada is now in private preview for GitHub Copilot",
-        "title_zh": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版",
-        "title_en": "GPT-Ada is now in private preview for GitHub Copilot",
-        "title_original": "GPT-Ada is now in private preview for GitHub Copilot",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-21T18:02:53.510396Z"
+        "scored_at": "2026-12-21T22:07:02.121990Z"
       }
     },
     {
@@ -443,15 +360,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.8814,
-      "importance": 0.8814,
-      "importance_score": 0.8814,
+      "score": 0.8728,
+      "importance": 0.8728,
+      "importance_score": 0.8728,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8413,
+        "recency": 0.7931,
         "story_heat": 0.5
       },
       "category": "official",
@@ -479,7 +396,173 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-21T18:02:53.510396Z"
+        "scored_at": "2026-12-21T22:07:02.121990Z"
+      }
+    },
+    {
+      "story_id": "story_0fd2b8b9d616",
+      "title": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版 / GPT-Ada is now in private preview for GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+      "primary_url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "e90f481c833e0b5c44ef56662d07fb98a300f50c",
+          "title": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版 / GPT-Ada is now in private preview for GitHub Copilot",
+          "title_zh": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版",
+          "title_en": "GPT-Ada is now in private preview for GitHub Copilot",
+          "title_original": "GPT-Ada is now in private preview for GitHub Copilot",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T14:43:59Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "e90f481c833e0b5c44ef56662d07fb98a300f50c",
+          "title": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版 / GPT-Ada is now in private preview for GitHub Copilot",
+          "title_zh": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版",
+          "title_en": "GPT-Ada is now in private preview for GitHub Copilot",
+          "title_original": "GPT-Ada is now in private preview for GitHub Copilot",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T14:43:59Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8419,
+      "importance": 0.8419,
+      "importance_score": 0.8419,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.8997,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T14:43:59Z",
+      "latest_at": "2026-12-21T14:43:59Z",
+      "primary_item": {
+        "id": "e90f481c833e0b5c44ef56662d07fb98a300f50c",
+        "title": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版 / GPT-Ada is now in private preview for GitHub Copilot",
+        "title_zh": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版",
+        "title_en": "GPT-Ada is now in private preview for GitHub Copilot",
+        "title_original": "GPT-Ada is now in private preview for GitHub Copilot",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-21T22:07:02.121990Z"
+      }
+    },
+    {
+      "story_id": "story_1c292073e79c",
+      "title": "2026 年 70 条最有用的提示和提示 / 70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
+      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
+      "source": "Google AI Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "a49ed6bb45fa608b7ea889933ae6d524634e1fff",
+          "title": "2026 年 70 条最有用的提示和提示 / 70 of our most helpful tips and prompts of 2026",
+          "title_zh": "2026 年 70 条最有用的提示和提示",
+          "title_en": "70 of our most helpful tips and prompts of 2026",
+          "title_original": "70 of our most helpful tips and prompts of 2026",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T16:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google AI Blog"
+      ],
+      "items": [
+        {
+          "id": "a49ed6bb45fa608b7ea889933ae6d524634e1fff",
+          "title": "2026 年 70 条最有用的提示和提示 / 70 of our most helpful tips and prompts of 2026",
+          "title_zh": "2026 年 70 条最有用的提示和提示",
+          "title_en": "70 of our most helpful tips and prompts of 2026",
+          "title_original": "70 of our most helpful tips and prompts of 2026",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T16:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8369,
+      "importance": 0.8369,
+      "importance_score": 0.8369,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.9163,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T16:00:00Z",
+      "latest_at": "2026-12-21T16:00:00Z",
+      "primary_item": {
+        "id": "a49ed6bb45fa608b7ea889933ae6d524634e1fff",
+        "title": "2026 年 70 条最有用的提示和提示 / 70 of our most helpful tips and prompts of 2026",
+        "title_zh": "2026 年 70 条最有用的提示和提示",
+        "title_en": "70 of our most helpful tips and prompts of 2026",
+        "title_original": "70 of our most helpful tips and prompts of 2026",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
+        "source": "Google AI Blog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-21T22:07:02.121990Z"
       }
     },
     {
@@ -527,15 +610,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.847,
-      "importance": 0.847,
-      "importance_score": 0.847,
+      "score": 0.8369,
+      "importance": 0.8369,
+      "importance_score": 0.8369,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.972,
+        "recency": 0.9163,
         "story_heat": 0.0
       },
       "category": "official",
@@ -562,7 +645,173 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-21T18:02:53.510396Z"
+        "scored_at": "2026-12-21T22:07:02.121990Z"
+      }
+    },
+    {
+      "story_id": "story_4d0e90f71a43",
+      "title": "在配备 DFlash2 绘图器的笔记本电脑和手机上，LFM3 速度提升高达 4.5 倍 / Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "primary_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "97cfb4b95466c71cf4aaadab5bbac834e3acc319",
+          "title": "在配备 DFlash2 绘图器的笔记本电脑和手机上，LFM3 速度提升高达 4.5 倍 / Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "title_zh": "在配备 DFlash2 绘图器的笔记本电脑和手机上，LFM3 速度提升高达 4.5 倍",
+          "title_en": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "title_original": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T18:12:39Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "97cfb4b95466c71cf4aaadab5bbac834e3acc319",
+          "title": "在配备 DFlash2 绘图器的笔记本电脑和手机上，LFM3 速度提升高达 4.5 倍 / Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "title_zh": "在配备 DFlash2 绘图器的笔记本电脑和手机上，LFM3 速度提升高达 4.5 倍",
+          "title_en": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "title_original": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T18:12:39Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8503,
+      "importance": 0.8503,
+      "importance_score": 0.8503,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.9461,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T18:12:39Z",
+      "latest_at": "2026-12-21T18:12:39Z",
+      "primary_item": {
+        "id": "97cfb4b95466c71cf4aaadab5bbac834e3acc319",
+        "title": "在配备 DFlash2 绘图器的笔记本电脑和手机上，LFM3 速度提升高达 4.5 倍 / Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+        "title_zh": "在配备 DFlash2 绘图器的笔记本电脑和手机上，LFM3 速度提升高达 4.5 倍",
+        "title_en": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+        "title_original": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-21T22:07:02.121990Z"
+      }
+    },
+    {
+      "story_id": "story_10807660431f",
+      "title": "默认情况下的问题时间表预览和草稿问题状态 / Issue timeline preview on by default and draft issue status",
+      "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
+      "primary_url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "4c5d2fcc49bd02681c526c3a23cad947847873b0",
+          "title": "默认情况下的问题时间表预览和草稿问题状态 / Issue timeline preview on by default and draft issue status",
+          "title_zh": "默认情况下的问题时间表预览和草稿问题状态",
+          "title_en": "Issue timeline preview on by default and draft issue status",
+          "title_original": "Issue timeline preview on by default and draft issue status",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T18:07:50Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "4c5d2fcc49bd02681c526c3a23cad947847873b0",
+          "title": "默认情况下的问题时间表预览和草稿问题状态 / Issue timeline preview on by default and draft issue status",
+          "title_zh": "默认情况下的问题时间表预览和草稿问题状态",
+          "title_en": "Issue timeline preview on by default and draft issue status",
+          "title_original": "Issue timeline preview on by default and draft issue status",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T18:07:50Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8341,
+      "importance": 0.8341,
+      "importance_score": 0.8341,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.945,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T18:07:50Z",
+      "latest_at": "2026-12-21T18:07:50Z",
+      "primary_item": {
+        "id": "4c5d2fcc49bd02681c526c3a23cad947847873b0",
+        "title": "默认情况下的问题时间表预览和草稿问题状态 / Issue timeline preview on by default and draft issue status",
+        "title_zh": "默认情况下的问题时间表预览和草稿问题状态",
+        "title_en": "Issue timeline preview on by default and draft issue status",
+        "title_original": "Issue timeline preview on by default and draft issue status",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-21T22:07:02.121990Z"
       }
     },
     {
@@ -610,15 +859,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8428,
-      "importance": 0.8428,
-      "importance_score": 0.8428,
+      "score": 0.8326,
+      "importance": 0.8326,
+      "importance_score": 0.8326,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9933,
+        "recency": 0.9365,
         "story_heat": 0.0
       },
       "category": "official",
@@ -645,90 +894,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-21T18:02:53.510396Z"
-      }
-    },
-    {
-      "story_id": "story_df768be74cfc",
-      "title": "用于完成 SARIF 上传的代码扫描 Webhook / Code scanning webhook for completed SARIF uploads",
-      "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
-      "primary_url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "1d42cdee8b3cdb20d0bef04946e0bf45946b1fd2",
-          "title": "用于完成 SARIF 上传的代码扫描 Webhook / Code scanning webhook for completed SARIF uploads",
-          "title_zh": "用于完成 SARIF 上传的代码扫描 Webhook",
-          "title_en": "Code scanning webhook for completed SARIF uploads",
-          "title_original": "Code scanning webhook for completed SARIF uploads",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-21T08:46:08Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "1d42cdee8b3cdb20d0bef04946e0bf45946b1fd2",
-          "title": "用于完成 SARIF 上传的代码扫描 Webhook / Code scanning webhook for completed SARIF uploads",
-          "title_zh": "用于完成 SARIF 上传的代码扫描 Webhook",
-          "title_en": "Code scanning webhook for completed SARIF uploads",
-          "title_original": "Code scanning webhook for completed SARIF uploads",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-21T08:46:08Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8216,
-      "importance": 0.8216,
-      "importance_score": 0.8216,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.8756,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-21T08:46:08Z",
-      "latest_at": "2026-12-21T08:46:08Z",
-      "primary_item": {
-        "id": "1d42cdee8b3cdb20d0bef04946e0bf45946b1fd2",
-        "title": "用于完成 SARIF 上传的代码扫描 Webhook / Code scanning webhook for completed SARIF uploads",
-        "title_zh": "用于完成 SARIF 上传的代码扫描 Webhook",
-        "title_en": "Code scanning webhook for completed SARIF uploads",
-        "title_original": "Code scanning webhook for completed SARIF uploads",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-21T18:02:53.510396Z"
+        "scored_at": "2026-12-21T22:07:02.121990Z"
       }
     },
     {
@@ -776,15 +942,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8228,
-      "importance": 0.8228,
-      "importance_score": 0.8228,
+      "score": 0.8142,
+      "importance": 0.8142,
+      "importance_score": 0.8142,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8381,
+        "recency": 0.7901,
         "story_heat": 0.0
       },
       "category": "official",
@@ -811,7 +977,90 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-21T18:02:53.510396Z"
+        "scored_at": "2026-12-21T22:07:02.121990Z"
+      }
+    },
+    {
+      "story_id": "story_df768be74cfc",
+      "title": "用于完成 SARIF 上传的代码扫描 Webhook / Code scanning webhook for completed SARIF uploads",
+      "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+      "primary_url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "1d42cdee8b3cdb20d0bef04946e0bf45946b1fd2",
+          "title": "用于完成 SARIF 上传的代码扫描 Webhook / Code scanning webhook for completed SARIF uploads",
+          "title_zh": "用于完成 SARIF 上传的代码扫描 Webhook",
+          "title_en": "Code scanning webhook for completed SARIF uploads",
+          "title_original": "Code scanning webhook for completed SARIF uploads",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T08:46:08Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "1d42cdee8b3cdb20d0bef04946e0bf45946b1fd2",
+          "title": "用于完成 SARIF 上传的代码扫描 Webhook / Code scanning webhook for completed SARIF uploads",
+          "title_zh": "用于完成 SARIF 上传的代码扫描 Webhook",
+          "title_en": "Code scanning webhook for completed SARIF uploads",
+          "title_original": "Code scanning webhook for completed SARIF uploads",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T08:46:08Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8126,
+      "importance": 0.8126,
+      "importance_score": 0.8126,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8255,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T08:46:08Z",
+      "latest_at": "2026-12-21T08:46:08Z",
+      "primary_item": {
+        "id": "1d42cdee8b3cdb20d0bef04946e0bf45946b1fd2",
+        "title": "用于完成 SARIF 上传的代码扫描 Webhook / Code scanning webhook for completed SARIF uploads",
+        "title_zh": "用于完成 SARIF 上传的代码扫描 Webhook",
+        "title_en": "Code scanning webhook for completed SARIF uploads",
+        "title_original": "Code scanning webhook for completed SARIF uploads",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-21T22:07:02.121990Z"
       }
     },
     {
@@ -859,21 +1108,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.755,
-      "importance": 0.755,
-      "importance_score": 0.755,
+      "score": 0.7454,
+      "importance": 0.7454,
+      "importance_score": 0.7454,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.93,
+        "recency": 0.8767,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-21T12:56:29.181768Z",
       "latest_at": "2026-12-21T12:56:29.181768Z",
@@ -893,7 +1141,90 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-21T18:02:53.510396Z"
+        "scored_at": "2026-12-21T22:07:02.121990Z"
+      }
+    },
+    {
+      "story_id": "story_7f203d481126",
+      "title": "在 Daybreak 中介绍 GPT‑6.2 网络和网络关键模型 / Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "primary_url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "993744848d6dec3e98cf963f308c58b42e9efb29",
+          "title": "在 Daybreak 中介绍 GPT‑6.2 网络和网络关键模型 / Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+          "title_zh": "在 Daybreak 中介绍 GPT‑6.2 网络和网络关键模型",
+          "title_en": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+          "title_original": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T00:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "993744848d6dec3e98cf963f308c58b42e9efb29",
+          "title": "在 Daybreak 中介绍 GPT‑6.2 网络和网络关键模型 / Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+          "title_zh": "在 Daybreak 中介绍 GPT‑6.2 网络和网络关键模型",
+          "title_en": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+          "title_original": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T00:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8109,
+      "importance": 0.8109,
+      "importance_score": 0.8109,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.7273,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T00:00:00Z",
+      "latest_at": "2026-12-21T00:00:00Z",
+      "primary_item": {
+        "id": "993744848d6dec3e98cf963f308c58b42e9efb29",
+        "title": "在 Daybreak 中介绍 GPT‑6.2 网络和网络关键模型 / Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "title_zh": "在 Daybreak 中介绍 GPT‑6.2 网络和网络关键模型",
+        "title_en": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "title_original": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-21T22:07:02.121990Z"
       }
     },
     {
@@ -941,21 +1272,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.755,
-      "importance": 0.755,
-      "importance_score": 0.755,
+      "score": 0.7454,
+      "importance": 0.7454,
+      "importance_score": 0.7454,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.93,
+        "recency": 0.8767,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-21T12:56:29.181768Z",
       "latest_at": "2026-12-21T12:56:29.181768Z",
@@ -975,7 +1305,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-21T18:02:53.510396Z"
+        "scored_at": "2026-12-21T22:07:02.121990Z"
       }
     },
     {
@@ -1023,21 +1353,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.755,
-      "importance": 0.755,
-      "importance_score": 0.755,
+      "score": 0.7454,
+      "importance": 0.7454,
+      "importance_score": 0.7454,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.93,
+        "recency": 0.8767,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-21T12:56:29.181768Z",
       "latest_at": "2026-12-21T12:56:29.181768Z",
@@ -1057,7 +1386,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-21T18:02:53.510396Z"
+        "scored_at": "2026-12-21T22:07:02.121990Z"
       }
     },
     {
@@ -1105,21 +1434,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.755,
-      "importance": 0.755,
-      "importance_score": 0.755,
+      "score": 0.7454,
+      "importance": 0.7454,
+      "importance_score": 0.7454,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.93,
+        "recency": 0.8767,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-21T12:56:29.181768Z",
       "latest_at": "2026-12-21T12:56:29.181768Z",
@@ -1139,7 +1467,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-21T18:02:53.510396Z"
+        "scored_at": "2026-12-21T22:07:02.121990Z"
       }
     },
     {
@@ -1187,21 +1515,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.755,
-      "importance": 0.755,
-      "importance_score": 0.755,
+      "score": 0.7454,
+      "importance": 0.7454,
+      "importance_score": 0.7454,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.93,
+        "recency": 0.8767,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-21T12:56:29.181768Z",
       "latest_at": "2026-12-21T12:56:29.181768Z",
@@ -1221,7 +1548,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-21T18:02:53.510396Z"
+        "scored_at": "2026-12-21T22:07:02.121990Z"
       }
     },
     {
@@ -1269,15 +1596,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.742,
-      "importance": 0.742,
-      "importance_score": 0.742,
+      "score": 0.7332,
+      "importance": 0.7332,
+      "importance_score": 0.7332,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8578,
+        "recency": 0.8087,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1302,7 +1629,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-21T18:02:53.510396Z"
+        "scored_at": "2026-12-21T22:07:02.121990Z"
       }
     },
     {
@@ -1465,15 +1792,15 @@
       ],
       "item_count": 5,
       "duplicate_count": 5,
-      "score": 0.5896,
-      "importance": 0.5896,
-      "importance_score": 0.5896,
+      "score": 0.5811,
+      "importance": 0.5811,
+      "importance_score": 0.5811,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8268,
+        "recency": 0.7794,
         "story_heat": 1.0
       },
       "category": "multi_source",
@@ -1498,615 +1825,146 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-21T18:02:53.510396Z"
+        "scored_at": "2026-12-21T22:07:02.121990Z"
       }
     },
     {
-      "story_id": "story_ecd6f6d1173a",
-      "title": "Anthropic 想要终结人类的好运",
-      "url": "https://simmsreeve.com/blog/lucky",
-      "primary_url": "https://simmsreeve.com/blog/lucky",
-      "source": "simmsreeve.com",
+      "story_id": "story_2ac26c3c8fb8",
+      "title": "Claude 破坏了最新的 Strata 0.2.35 版本发布",
+      "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+      "primary_url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+      "source": "nitter.ip6arpa.uk",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "1f1c301a9e69b4c8c00f066987d38b2baf971d90",
-          "title": "Anthropic 想要终结人类的好运",
-          "title_zh": "Anthropic 想要终结人类的好运",
+          "id": "1aead8d4015af7b9ffb4b5529ae7cb200e97448a",
+          "title": "Claude 破坏了最新的 Strata 0.2.35 版本发布",
+          "title_zh": "Claude 破坏了最新的 Strata 0.2.35 版本发布",
           "title_en": null,
-          "title_original": "Anthropic 想要终结人类的好运",
+          "title_original": "Claude 破坏了最新的 Strata 0.2.35 版本发布",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://simmsreeve.com/blog/lucky",
-          "source": "simmsreeve.com",
+          "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+          "source": "nitter.ip6arpa.uk",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-21T15:43:37.312000Z"
+          "published_at": "2026-12-21T19:27:43.241000Z"
         },
         {
-          "id": "6f748b9e96f34eced5618cda71bb8aee3960d371",
-          "title": "Anthropic 想要终结人类的好运 / Anthropic Wants to End Humanity's Good Fortunes",
-          "title_zh": "Anthropic 想要终结人类的好运",
-          "title_en": "Anthropic Wants to End Humanity's Good Fortunes",
-          "title_original": "Anthropic Wants to End Humanity's Good Fortunes",
+          "id": "ab73419eed0a001941d956bca8c7fe1751d78c6a",
+          "title": "Claude 破坏了最新的 Strata 0.2.35 版本发布 / Claude sabotaged latest Strata 0.2.35 release",
+          "title_zh": "Claude 破坏了最新的 Strata 0.2.35 版本发布",
+          "title_en": "Claude sabotaged latest Strata 0.2.35 release",
+          "title_original": "Claude sabotaged latest Strata 0.2.35 release",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://simmsreeve.com/blog/lucky",
+          "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-21T14:47:45Z"
+          "published_at": "2026-12-21T18:40:23Z"
         },
         {
-          "id": "de12a3dc9cfe8e6ef91266b19fc40dcc84bac3d5",
-          "title": "Anthropic 想要终结人类的好运 / I hope Anthropic don’t bring an end to our luck",
-          "title_zh": "Anthropic 想要终结人类的好运",
-          "title_en": "I hope Anthropic don’t bring an end to our luck",
-          "title_original": "I hope Anthropic don’t bring an end to our luck",
+          "id": "3895b2094acb60f51b3ea0dd2529e4c1cc35f856",
+          "title": "Claude 破坏了最新的 Strata 0.2.35 版本发布 / Claude sabotaged latest Strata release?",
+          "title_zh": "Claude 破坏了最新的 Strata 0.2.35 版本发布",
+          "title_en": "Claude sabotaged latest Strata release?",
+          "title_original": "Claude sabotaged latest Strata release?",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://simmsreeve.com/blog/lucky",
+          "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-21T14:47:45Z"
+          "published_at": "2026-12-21T18:40:23Z"
         }
       ],
       "source_count": 3,
       "source_names": [
         "Hacker News",
         "Hacker News · 24h最热",
-        "simmsreeve.com"
+        "nitter.ip6arpa.uk"
       ],
       "items": [
         {
-          "id": "1f1c301a9e69b4c8c00f066987d38b2baf971d90",
-          "title": "Anthropic 想要终结人类的好运",
-          "title_zh": "Anthropic 想要终结人类的好运",
+          "id": "1aead8d4015af7b9ffb4b5529ae7cb200e97448a",
+          "title": "Claude 破坏了最新的 Strata 0.2.35 版本发布",
+          "title_zh": "Claude 破坏了最新的 Strata 0.2.35 版本发布",
           "title_en": null,
-          "title_original": "Anthropic 想要终结人类的好运",
+          "title_original": "Claude 破坏了最新的 Strata 0.2.35 版本发布",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://simmsreeve.com/blog/lucky",
-          "source": "simmsreeve.com",
+          "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+          "source": "nitter.ip6arpa.uk",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-21T15:43:37.312000Z"
+          "published_at": "2026-12-21T19:27:43.241000Z"
         },
         {
-          "id": "6f748b9e96f34eced5618cda71bb8aee3960d371",
-          "title": "Anthropic 想要终结人类的好运 / Anthropic Wants to End Humanity's Good Fortunes",
-          "title_zh": "Anthropic 想要终结人类的好运",
-          "title_en": "Anthropic Wants to End Humanity's Good Fortunes",
-          "title_original": "Anthropic Wants to End Humanity's Good Fortunes",
+          "id": "ab73419eed0a001941d956bca8c7fe1751d78c6a",
+          "title": "Claude 破坏了最新的 Strata 0.2.35 版本发布 / Claude sabotaged latest Strata 0.2.35 release",
+          "title_zh": "Claude 破坏了最新的 Strata 0.2.35 版本发布",
+          "title_en": "Claude sabotaged latest Strata 0.2.35 release",
+          "title_original": "Claude sabotaged latest Strata 0.2.35 release",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://simmsreeve.com/blog/lucky",
+          "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-21T14:47:45Z"
+          "published_at": "2026-12-21T18:40:23Z"
         },
         {
-          "id": "de12a3dc9cfe8e6ef91266b19fc40dcc84bac3d5",
-          "title": "Anthropic 想要终结人类的好运 / I hope Anthropic don’t bring an end to our luck",
-          "title_zh": "Anthropic 想要终结人类的好运",
-          "title_en": "I hope Anthropic don’t bring an end to our luck",
-          "title_original": "I hope Anthropic don’t bring an end to our luck",
+          "id": "3895b2094acb60f51b3ea0dd2529e4c1cc35f856",
+          "title": "Claude 破坏了最新的 Strata 0.2.35 版本发布 / Claude sabotaged latest Strata release?",
+          "title_zh": "Claude 破坏了最新的 Strata 0.2.35 版本发布",
+          "title_en": "Claude sabotaged latest Strata release?",
+          "title_original": "Claude sabotaged latest Strata release?",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://simmsreeve.com/blog/lucky",
+          "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-21T14:47:45Z"
+          "published_at": "2026-12-21T18:40:23Z"
         }
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5651,
-      "importance": 0.5651,
-      "importance_score": 0.5651,
+      "score": 0.5642,
+      "importance": 0.5642,
+      "importance_score": 0.5642,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9682,
+        "recency": 0.9633,
         "story_heat": 0.5
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-21T14:47:45Z",
-      "latest_at": "2026-12-21T15:43:37.312000Z",
+      "earliest_at": "2026-12-21T18:40:23Z",
+      "latest_at": "2026-12-21T19:27:43.241000Z",
       "primary_item": {
-        "id": "1f1c301a9e69b4c8c00f066987d38b2baf971d90",
-        "title": "Anthropic 想要终结人类的好运",
-        "title_zh": "Anthropic 想要终结人类的好运",
+        "id": "1aead8d4015af7b9ffb4b5529ae7cb200e97448a",
+        "title": "Claude 破坏了最新的 Strata 0.2.35 版本发布",
+        "title_zh": "Claude 破坏了最新的 Strata 0.2.35 版本发布",
         "title_en": null,
-        "title_original": "Anthropic 想要终结人类的好运",
+        "title_original": "Claude 破坏了最新的 Strata 0.2.35 版本发布",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://simmsreeve.com/blog/lucky",
-        "source": "simmsreeve.com",
+        "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+        "source": "nitter.ip6arpa.uk",
         "source_name": "Buzzing"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-21T18:02:53.510396Z"
-      }
-    },
-    {
-      "story_id": "story_4606ac7af965",
-      "title": "Anthropic 开源类 Rust 新语言 Rattle，用数学证明卡住 AI 代码隐患",
-      "url": "https://www.aibase.com/news/33012",
-      "primary_url": "https://www.aibase.com/news/33012",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "8af9a0afde466931fbebf84cba568f61d011769d",
-          "title": "Anthropic 开源类 Rust 新语言 Rattle，用数学证明卡住 AI 代码隐患",
-          "title_zh": "Anthropic 开源类 Rust 新语言 Rattle，用数学证明卡住 AI 代码隐患",
-          "title_en": null,
-          "title_original": "Anthropic 开源类 Rust 新语言 Rattle，用数学证明卡住 AI 代码隐患",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33012",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-21T07:20:54.851104Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "8af9a0afde466931fbebf84cba568f61d011769d",
-          "title": "Anthropic 开源类 Rust 新语言 Rattle，用数学证明卡住 AI 代码隐患",
-          "title_zh": "Anthropic 开源类 Rust 新语言 Rattle，用数学证明卡住 AI 代码隐患",
-          "title_en": null,
-          "title_original": "Anthropic 开源类 Rust 新语言 Rattle，用数学证明卡住 AI 代码隐患",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33012",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-21T07:20:54.851104Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.742,
-      "importance": 0.742,
-      "importance_score": 0.742,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8578,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-21T07:20:54.851104Z",
-      "latest_at": "2026-12-21T07:20:54.851104Z",
-      "primary_item": {
-        "id": "8af9a0afde466931fbebf84cba568f61d011769d",
-        "title": "Anthropic 开源类 Rust 新语言 Rattle，用数学证明卡住 AI 代码隐患",
-        "title_zh": "Anthropic 开源类 Rust 新语言 Rattle，用数学证明卡住 AI 代码隐患",
-        "title_en": null,
-        "title_original": "Anthropic 开源类 Rust 新语言 Rattle，用数学证明卡住 AI 代码隐患",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33012",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-21T18:02:53.510396Z"
-      }
-    },
-    {
-      "story_id": "story_3cfe4374b744",
-      "title": "致 Anthropic：“这可不是回报他人所教内容的好方式”",
-      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
-      "primary_url": "https://twitter.com/arthurmensch/status/2134902728568774739",
-      "source": "twitter.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "c114e599d07a47e2b8f3ed2c15642e2b32f8e0b0",
-          "title": "致 Anthropic：“这可不是回报他人所教内容的好方式”",
-          "title_zh": "致 Anthropic：“这可不是回报他人所教内容的好方式”",
-          "title_en": null,
-          "title_original": "致 Anthropic：“这可不是回报他人所教内容的好方式”",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
-          "source": "twitter.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-21T10:55:39.967000Z"
-        },
-        {
-          "id": "5cca2ad6a3545d551d2e1e6d0a8f10ac846103d4",
-          "title": "致 Anthropic：“这可不是回报他人所教内容的好方式” / To Anthropic: \"Not a great way for paying back what you learned from others\"",
-          "title_zh": "致 Anthropic：“这可不是回报他人所教内容的好方式”",
-          "title_en": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-          "title_original": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-21T09:32:34Z"
-        },
-        {
-          "id": "279b01c9a4393949870a195910651dec96544822",
-          "title": "致 Anthropic：“这不是回报从他人那里学到的东西的好方法” / To Anthropic: \"Not a great way for paying back what you learned from others\"",
-          "title_zh": "致 Anthropic：“这不是回报从他人那里学到的东西的好方法”",
-          "title_en": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-          "title_original": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50988103",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-21T09:32:34Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "hackernews",
-        "twitter.com"
-      ],
-      "items": [
-        {
-          "id": "c114e599d07a47e2b8f3ed2c15642e2b32f8e0b0",
-          "title": "致 Anthropic：“这可不是回报他人所教内容的好方式”",
-          "title_zh": "致 Anthropic：“这可不是回报他人所教内容的好方式”",
-          "title_en": null,
-          "title_original": "致 Anthropic：“这可不是回报他人所教内容的好方式”",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
-          "source": "twitter.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-21T10:55:39.967000Z"
-        },
-        {
-          "id": "5cca2ad6a3545d551d2e1e6d0a8f10ac846103d4",
-          "title": "致 Anthropic：“这可不是回报他人所教内容的好方式” / To Anthropic: \"Not a great way for paying back what you learned from others\"",
-          "title_zh": "致 Anthropic：“这可不是回报他人所教内容的好方式”",
-          "title_en": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-          "title_original": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-21T09:32:34Z"
-        },
-        {
-          "id": "279b01c9a4393949870a195910651dec96544822",
-          "title": "致 Anthropic：“这不是回报从他人那里学到的东西的好方法” / To Anthropic: \"Not a great way for paying back what you learned from others\"",
-          "title_zh": "致 Anthropic：“这不是回报从他人那里学到的东西的好方法”",
-          "title_en": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-          "title_original": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50988103",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-21T09:32:34Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5534,
-      "importance": 0.5534,
-      "importance_score": 0.5534,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9033,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-21T09:32:34Z",
-      "latest_at": "2026-12-21T10:55:39.967000Z",
-      "primary_item": {
-        "id": "c114e599d07a47e2b8f3ed2c15642e2b32f8e0b0",
-        "title": "致 Anthropic：“这可不是回报他人所教内容的好方式”",
-        "title_zh": "致 Anthropic：“这可不是回报他人所教内容的好方式”",
-        "title_en": null,
-        "title_original": "致 Anthropic：“这可不是回报他人所教内容的好方式”",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
-        "source": "twitter.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-21T18:02:53.510396Z"
-      }
-    },
-    {
-      "story_id": "story_d5875e7c36ef",
-      "title": "在开放式文化问题测试中，日本受到人工智能模型的青睐 / Japan favoured by AI models when tested on open-ended cultural questions",
-      "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
-      "primary_url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "d430cefd11234990fb255d88de46c2cfb15273bf",
-          "title": "在开放式文化问题测试中，日本受到人工智能模型的青睐 / Japan favoured by AI models when tested on open-ended cultural questions",
-          "title_zh": "在开放式文化问题测试中，日本受到人工智能模型的青睐",
-          "title_en": "Japan favoured by AI models when tested on open-ended cultural questions",
-          "title_original": "Japan favoured by AI models when tested on open-ended cultural questions",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-21T16:49:21Z"
-        },
-        {
-          "id": "215f1de4b768e8060dbac8c2d25922ec03a6c585",
-          "title": "在开放式文化问题测试中，日本受到人工智能模型的青睐 / Japan favoured by AI models when tested on open-ended cultural questions",
-          "title_zh": "在开放式文化问题测试中，日本受到人工智能模型的青睐",
-          "title_en": "Japan favoured by AI models when tested on open-ended cultural questions",
-          "title_original": "Japan favoured by AI models when tested on open-ended cultural questions",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50993159",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-21T16:49:21Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "d430cefd11234990fb255d88de46c2cfb15273bf",
-          "title": "在开放式文化问题测试中，日本受到人工智能模型的青睐 / Japan favoured by AI models when tested on open-ended cultural questions",
-          "title_zh": "在开放式文化问题测试中，日本受到人工智能模型的青睐",
-          "title_en": "Japan favoured by AI models when tested on open-ended cultural questions",
-          "title_original": "Japan favoured by AI models when tested on open-ended cultural questions",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-21T16:49:21Z"
-        },
-        {
-          "id": "215f1de4b768e8060dbac8c2d25922ec03a6c585",
-          "title": "在开放式文化问题测试中，日本受到人工智能模型的青睐 / Japan favoured by AI models when tested on open-ended cultural questions",
-          "title_zh": "在开放式文化问题测试中，日本受到人工智能模型的青睐",
-          "title_en": "Japan favoured by AI models when tested on open-ended cultural questions",
-          "title_original": "Japan favoured by AI models when tested on open-ended cultural questions",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50993159",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-21T16:49:21Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5428,
-      "importance": 0.5428,
-      "importance_score": 0.5428,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9836,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-21T16:49:21Z",
-      "latest_at": "2026-12-21T16:49:21Z",
-      "primary_item": {
-        "id": "d430cefd11234990fb255d88de46c2cfb15273bf",
-        "title": "在开放式文化问题测试中，日本受到人工智能模型的青睐 / Japan favoured by AI models when tested on open-ended cultural questions",
-        "title_zh": "在开放式文化问题测试中，日本受到人工智能模型的青睐",
-        "title_en": "Japan favoured by AI models when tested on open-ended cultural questions",
-        "title_original": "Japan favoured by AI models when tested on open-ended cultural questions",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-21T18:02:53.510396Z"
-      }
-    },
-    {
-      "story_id": "story_cc24fbd3c34c",
-      "title": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验",
-      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
-      "primary_url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
-      "source": "www.reuters.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "67b42c0138a28d56d5002919025b40c83d3e22a4",
-          "title": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验",
-          "title_zh": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验",
-          "title_en": null,
-          "title_original": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
-          "source": "www.reuters.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-21T04:32:03.177000Z"
-        },
-        {
-          "id": "957d405668c1a88f12da5556d9f415d7a24f7220",
-          "title": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验 / OpenAI halts AI experiment after agents begin pursuing own goals",
-          "title_zh": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验",
-          "title_en": "OpenAI halts AI experiment after agents begin pursuing own goals",
-          "title_original": "OpenAI halts AI experiment after agents begin pursuing own goals",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-21T01:45:19Z"
-        },
-        {
-          "id": "7ff0d8f7babd1418153bd6313ceb18a78851ad27",
-          "title": "在智能体开始追求自己的目标后，OpenAI 停止了人工智能实验 / OpenAI halts AI experiment after agents begin pursuing own goals",
-          "title_zh": "在智能体开始追求自己的目标后，OpenAI 停止了人工智能实验",
-          "title_en": "OpenAI halts AI experiment after agents begin pursuing own goals",
-          "title_original": "OpenAI halts AI experiment after agents begin pursuing own goals",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50984133",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-21T01:45:19Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "hackernews",
-        "www.reuters.com"
-      ],
-      "items": [
-        {
-          "id": "67b42c0138a28d56d5002919025b40c83d3e22a4",
-          "title": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验",
-          "title_zh": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验",
-          "title_en": null,
-          "title_original": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
-          "source": "www.reuters.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-21T04:32:03.177000Z"
-        },
-        {
-          "id": "957d405668c1a88f12da5556d9f415d7a24f7220",
-          "title": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验 / OpenAI halts AI experiment after agents begin pursuing own goals",
-          "title_zh": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验",
-          "title_en": "OpenAI halts AI experiment after agents begin pursuing own goals",
-          "title_original": "OpenAI halts AI experiment after agents begin pursuing own goals",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-21T01:45:19Z"
-        },
-        {
-          "id": "7ff0d8f7babd1418153bd6313ceb18a78851ad27",
-          "title": "在智能体开始追求自己的目标后，OpenAI 停止了人工智能实验 / OpenAI halts AI experiment after agents begin pursuing own goals",
-          "title_zh": "在智能体开始追求自己的目标后，OpenAI 停止了人工智能实验",
-          "title_en": "OpenAI halts AI experiment after agents begin pursuing own goals",
-          "title_original": "OpenAI halts AI experiment after agents begin pursuing own goals",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50984133",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-21T01:45:19Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5391,
-      "importance": 0.5391,
-      "importance_score": 0.5391,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8237,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-21T01:45:19Z",
-      "latest_at": "2026-12-21T04:32:03.177000Z",
-      "primary_item": {
-        "id": "67b42c0138a28d56d5002919025b40c83d3e22a4",
-        "title": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验",
-        "title_zh": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验",
-        "title_en": null,
-        "title_original": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
-        "source": "www.reuters.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-21T18:02:53.510396Z"
+        "scored_at": "2026-12-21T22:07:02.121990Z"
       }
     }
   ]
