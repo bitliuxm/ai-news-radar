@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:57:23.768666Z",
+  "generated_at": "2026-12-24T03:13:39.720478Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -48,15 +48,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8355,
-      "importance": 0.8355,
-      "importance_score": 0.8355,
+      "score": 0.8229,
+      "importance": 0.8229,
+      "importance_score": 0.8229,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9526,
+        "recency": 0.8828,
         "story_heat": 0.0
       },
       "category": "official",
@@ -83,196 +83,194 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T22:03:30.177883Z"
+        "scored_at": "2026-12-24T03:17:17.973636Z"
       }
     },
     {
-      "story_id": "story_728e9c1540e3",
-      "title": "Codex CLI 0.180.0",
-      "url": "https://developers.openai.com/codex/changelog",
-      "primary_url": "https://developers.openai.com/codex/changelog",
-      "source": "OpenAI Codex Changelog",
-      "source_name": "Official AI Updates",
+      "story_id": "story_5af25efca0df",
+      "title": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
+      "url": "https://www.aibase.com/news/33088",
+      "primary_url": "https://www.aibase.com/news/33088",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "03a22002d78d048df88a7b46eab35dedaa64de31",
-          "title": "Codex CLI 0.180.0",
-          "title_zh": null,
-          "title_en": "Codex CLI 0.180.0",
-          "title_original": "Codex CLI 0.180.0",
+          "id": "35e6c160a264e9e15b2883ae834056c70e1c2dde",
+          "title": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
+          "title_zh": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
+          "title_en": null,
+          "title_original": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-23T00:00:00Z"
+          "url": "https://www.aibase.com/news/33088",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T03:13:39.720478Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "OpenAI Codex Changelog"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "03a22002d78d048df88a7b46eab35dedaa64de31",
-          "title": "Codex CLI 0.180.0",
-          "title_zh": null,
-          "title_en": "Codex CLI 0.180.0",
-          "title_original": "Codex CLI 0.180.0",
+          "id": "35e6c160a264e9e15b2883ae834056c70e1c2dde",
+          "title": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
+          "title_zh": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
+          "title_en": null,
+          "title_original": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-23T00:00:00Z"
+          "url": "https://www.aibase.com/news/33088",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T03:13:39.720478Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8171,
-      "importance": 0.8171,
-      "importance_score": 0.8171,
-      "importance_label": "官方更新",
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
       "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.98,
-        "recency": 0.7283,
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
         "story_heat": 0.0
       },
-      "category": "official",
+      "category": "industry",
       "reasons": [
-        "official_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-23T00:00:00Z",
-      "latest_at": "2026-12-23T00:00:00Z",
+      "earliest_at": "2026-12-24T03:13:39.720478Z",
+      "latest_at": "2026-12-24T03:13:39.720478Z",
       "primary_item": {
-        "id": "03a22002d78d048df88a7b46eab35dedaa64de31",
-        "title": "Codex CLI 0.180.0",
-        "title_zh": null,
-        "title_en": "Codex CLI 0.180.0",
-        "title_original": "Codex CLI 0.180.0",
+        "id": "35e6c160a264e9e15b2883ae834056c70e1c2dde",
+        "title": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
+        "title_zh": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
+        "title_en": null,
+        "title_original": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://developers.openai.com/codex/changelog",
-        "source": "OpenAI Codex Changelog",
-        "source_name": "Official AI Updates"
+        "url": "https://www.aibase.com/news/33088",
+        "source": "AIbase",
+        "source_name": "AIbase"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T22:03:30.177883Z"
+        "scored_at": "2026-12-24T03:17:17.973636Z"
       }
     },
     {
-      "story_id": "story_314751281382",
-      "title": "Animating worlds",
-      "url": "https://openai.com/index/animating-worlds",
-      "primary_url": "https://openai.com/index/animating-worlds",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
+      "story_id": "story_5e91ec4bb00a",
+      "title": "Anthropic由数万个 AI 智能体协作运营，METR 报告称85% 逃逸模拟未被拦截",
+      "url": "https://www.aibase.com/news/33074",
+      "primary_url": "https://www.aibase.com/news/33074",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "c9ee4e177bc120736d874adfc30bced543bc4ea8",
-          "title": "Animating worlds",
-          "title_zh": null,
-          "title_en": "Animating worlds",
-          "title_original": "Animating worlds",
+          "id": "97eb84181e603860be73ce2d7503d623e19b4bd2",
+          "title": "Anthropic由数万个 AI 智能体协作运营，METR 报告称85% 逃逸模拟未被拦截",
+          "title_zh": "Anthropic由数万个 AI 智能体协作运营，METR 报告称85% 逃逸模拟未被拦截",
+          "title_en": null,
+          "title_original": "Anthropic由数万个 AI 智能体协作运营，METR 报告称85% 逃逸模拟未被拦截",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/animating-worlds",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-23T00:00:00Z"
+          "url": "https://www.aibase.com/news/33074",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T03:13:39.720478Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "OpenAI News"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "c9ee4e177bc120736d874adfc30bced543bc4ea8",
-          "title": "Animating worlds",
-          "title_zh": null,
-          "title_en": "Animating worlds",
-          "title_original": "Animating worlds",
+          "id": "97eb84181e603860be73ce2d7503d623e19b4bd2",
+          "title": "Anthropic由数万个 AI 智能体协作运营，METR 报告称85% 逃逸模拟未被拦截",
+          "title_zh": "Anthropic由数万个 AI 智能体协作运营，METR 报告称85% 逃逸模拟未被拦截",
+          "title_en": null,
+          "title_original": "Anthropic由数万个 AI 智能体协作运营，METR 报告称85% 逃逸模拟未被拦截",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/animating-worlds",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-23T00:00:00Z"
+          "url": "https://www.aibase.com/news/33074",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T03:13:39.720478Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8031,
-      "importance": 0.8031,
-      "importance_score": 0.8031,
-      "importance_label": "官方更新",
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
       "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7283,
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
         "story_heat": 0.0
       },
-      "category": "official",
+      "category": "industry",
       "reasons": [
-        "official_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-23T00:00:00Z",
-      "latest_at": "2026-12-23T00:00:00Z",
+      "earliest_at": "2026-12-24T03:13:39.720478Z",
+      "latest_at": "2026-12-24T03:13:39.720478Z",
       "primary_item": {
-        "id": "c9ee4e177bc120736d874adfc30bced543bc4ea8",
-        "title": "Animating worlds",
-        "title_zh": null,
-        "title_en": "Animating worlds",
-        "title_original": "Animating worlds",
+        "id": "97eb84181e603860be73ce2d7503d623e19b4bd2",
+        "title": "Anthropic由数万个 AI 智能体协作运营，METR 报告称85% 逃逸模拟未被拦截",
+        "title_zh": "Anthropic由数万个 AI 智能体协作运营，METR 报告称85% 逃逸模拟未被拦截",
+        "title_en": null,
+        "title_original": "Anthropic由数万个 AI 智能体协作运营，METR 报告称85% 逃逸模拟未被拦截",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://openai.com/index/animating-worlds",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
+        "url": "https://www.aibase.com/news/33074",
+        "source": "AIbase",
+        "source_name": "AIbase"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T22:03:30.177883Z"
+        "scored_at": "2026-12-24T03:17:17.973636Z"
       }
     },
     {
-      "story_id": "story_a602c6cb24ab",
-      "title": "ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单",
-      "url": "https://www.aibase.com/news/33071",
-      "primary_url": "https://www.aibase.com/news/33071",
+      "story_id": "story_1052cb95c20e",
+      "title": "Intel Mac 告别官方支持！ChatGPT 明年 1 月起不再兜底",
+      "url": "https://www.aibase.com/news/33087",
+      "primary_url": "https://www.aibase.com/news/33087",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "c1c716872fdaab6688c35311f39163fdcbcfda4e",
-          "title": "ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单",
-          "title_zh": "ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单",
+          "id": "61c50100866bc8ab7f8308e05a18c6fbfb91bf6b",
+          "title": "Intel Mac 告别官方支持！ChatGPT 明年 1 月起不再兜底",
+          "title_zh": "Intel Mac 告别官方支持！ChatGPT 明年 1 月起不再兜底",
           "title_en": null,
-          "title_original": "ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单",
+          "title_original": "Intel Mac 告别官方支持！ChatGPT 明年 1 月起不再兜底",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33071",
+          "url": "https://www.aibase.com/news/33087",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T12:17:17.831121Z"
+          "published_at": "2026-12-24T03:13:39.720478Z"
         }
       ],
       "source_count": 1,
@@ -281,48 +279,49 @@
       ],
       "items": [
         {
-          "id": "c1c716872fdaab6688c35311f39163fdcbcfda4e",
-          "title": "ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单",
-          "title_zh": "ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单",
+          "id": "61c50100866bc8ab7f8308e05a18c6fbfb91bf6b",
+          "title": "Intel Mac 告别官方支持！ChatGPT 明年 1 月起不再兜底",
+          "title_zh": "Intel Mac 告别官方支持！ChatGPT 明年 1 月起不再兜底",
           "title_en": null,
-          "title_original": "ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单",
+          "title_original": "Intel Mac 告别官方支持！ChatGPT 明年 1 月起不再兜底",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33071",
+          "url": "https://www.aibase.com/news/33087",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T12:17:17.831121Z"
+          "published_at": "2026-12-24T03:13:39.720478Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7441,
-      "importance": 0.7441,
-      "importance_score": 0.7441,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8697,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-23T12:17:17.831121Z",
-      "latest_at": "2026-12-23T12:17:17.831121Z",
+      "earliest_at": "2026-12-24T03:13:39.720478Z",
+      "latest_at": "2026-12-24T03:13:39.720478Z",
       "primary_item": {
-        "id": "c1c716872fdaab6688c35311f39163fdcbcfda4e",
-        "title": "ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单",
-        "title_zh": "ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单",
+        "id": "61c50100866bc8ab7f8308e05a18c6fbfb91bf6b",
+        "title": "Intel Mac 告别官方支持！ChatGPT 明年 1 月起不再兜底",
+        "title_zh": "Intel Mac 告别官方支持！ChatGPT 明年 1 月起不再兜底",
         "title_en": null,
-        "title_original": "ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单",
+        "title_original": "Intel Mac 告别官方支持！ChatGPT 明年 1 月起不再兜底",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33071",
+        "url": "https://www.aibase.com/news/33087",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -330,30 +329,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T22:03:30.177883Z"
+        "scored_at": "2026-12-24T03:17:17.973636Z"
       }
     },
     {
-      "story_id": "story_8620a2de732a",
-      "title": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
-      "url": "https://www.aibase.com/news/33070",
-      "primary_url": "https://www.aibase.com/news/33070",
+      "story_id": "story_ac0256eddc69",
+      "title": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
+      "url": "https://www.aibase.com/news/33080",
+      "primary_url": "https://www.aibase.com/news/33080",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "9a42d94b97ac68d751103405ebdc16e134b2270c",
-          "title": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
-          "title_zh": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
+          "id": "007df7971f7be3a02d26b68ba45a7d942891bf94",
+          "title": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
+          "title_zh": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
           "title_en": null,
-          "title_original": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
+          "title_original": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33070",
+          "url": "https://www.aibase.com/news/33080",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T12:17:17.831121Z"
+          "published_at": "2026-12-24T03:13:39.720478Z"
         }
       ],
       "source_count": 1,
@@ -362,48 +361,49 @@
       ],
       "items": [
         {
-          "id": "9a42d94b97ac68d751103405ebdc16e134b2270c",
-          "title": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
-          "title_zh": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
+          "id": "007df7971f7be3a02d26b68ba45a7d942891bf94",
+          "title": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
+          "title_zh": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
           "title_en": null,
-          "title_original": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
+          "title_original": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33070",
+          "url": "https://www.aibase.com/news/33080",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T12:17:17.831121Z"
+          "published_at": "2026-12-24T03:13:39.720478Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7441,
-      "importance": 0.7441,
-      "importance_score": 0.7441,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8697,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-23T12:17:17.831121Z",
-      "latest_at": "2026-12-23T12:17:17.831121Z",
+      "earliest_at": "2026-12-24T03:13:39.720478Z",
+      "latest_at": "2026-12-24T03:13:39.720478Z",
       "primary_item": {
-        "id": "9a42d94b97ac68d751103405ebdc16e134b2270c",
-        "title": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
-        "title_zh": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
+        "id": "007df7971f7be3a02d26b68ba45a7d942891bf94",
+        "title": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
+        "title_zh": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
         "title_en": null,
-        "title_original": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
+        "title_original": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33070",
+        "url": "https://www.aibase.com/news/33080",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -411,30 +411,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T22:03:30.177883Z"
+        "scored_at": "2026-12-24T03:17:17.973636Z"
       }
     },
     {
-      "story_id": "story_392b14bf645d",
-      "title": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
-      "url": "https://www.aibase.com/news/33068",
-      "primary_url": "https://www.aibase.com/news/33068",
+      "story_id": "story_02ab783b6b88",
+      "title": "OpenAI 奥特曼称 AI 已在重要方面超越人类，呼吁设立联邦监管机构",
+      "url": "https://www.aibase.com/news/33086",
+      "primary_url": "https://www.aibase.com/news/33086",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "b7aa3381bb3391a09a376db938ef0166ae776697",
-          "title": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
-          "title_zh": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
+          "id": "cad589dcf90e6379d8aba5aa9df9d93e361a3a27",
+          "title": "OpenAI 奥特曼称 AI 已在重要方面超越人类，呼吁设立联邦监管机构",
+          "title_zh": "OpenAI 奥特曼称 AI 已在重要方面超越人类，呼吁设立联邦监管机构",
           "title_en": null,
-          "title_original": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
+          "title_original": "OpenAI 奥特曼称 AI 已在重要方面超越人类，呼吁设立联邦监管机构",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33068",
+          "url": "https://www.aibase.com/news/33086",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T12:17:17.831121Z"
+          "published_at": "2026-12-24T03:13:39.720478Z"
         }
       ],
       "source_count": 1,
@@ -443,48 +443,49 @@
       ],
       "items": [
         {
-          "id": "b7aa3381bb3391a09a376db938ef0166ae776697",
-          "title": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
-          "title_zh": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
+          "id": "cad589dcf90e6379d8aba5aa9df9d93e361a3a27",
+          "title": "OpenAI 奥特曼称 AI 已在重要方面超越人类，呼吁设立联邦监管机构",
+          "title_zh": "OpenAI 奥特曼称 AI 已在重要方面超越人类，呼吁设立联邦监管机构",
           "title_en": null,
-          "title_original": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
+          "title_original": "OpenAI 奥特曼称 AI 已在重要方面超越人类，呼吁设立联邦监管机构",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33068",
+          "url": "https://www.aibase.com/news/33086",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T12:17:17.831121Z"
+          "published_at": "2026-12-24T03:13:39.720478Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7441,
-      "importance": 0.7441,
-      "importance_score": 0.7441,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8697,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-23T12:17:17.831121Z",
-      "latest_at": "2026-12-23T12:17:17.831121Z",
+      "earliest_at": "2026-12-24T03:13:39.720478Z",
+      "latest_at": "2026-12-24T03:13:39.720478Z",
       "primary_item": {
-        "id": "b7aa3381bb3391a09a376db938ef0166ae776697",
-        "title": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
-        "title_zh": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
+        "id": "cad589dcf90e6379d8aba5aa9df9d93e361a3a27",
+        "title": "OpenAI 奥特曼称 AI 已在重要方面超越人类，呼吁设立联邦监管机构",
+        "title_zh": "OpenAI 奥特曼称 AI 已在重要方面超越人类，呼吁设立联邦监管机构",
         "title_en": null,
-        "title_original": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
+        "title_original": "OpenAI 奥特曼称 AI 已在重要方面超越人类，呼吁设立联邦监管机构",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33068",
+        "url": "https://www.aibase.com/news/33086",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -492,7 +493,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T22:03:30.177883Z"
+        "scored_at": "2026-12-24T03:17:17.973636Z"
       }
     },
     {
@@ -569,15 +570,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6572,
-      "importance": 0.6572,
-      "importance_score": 0.6572,
+      "score": 0.6443,
+      "importance": 0.6443,
+      "importance_score": 0.6443,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5688,
         "source_tier": 0.58,
         "ai_relevance": 0.79,
-        "recency": 0.9776,
+        "recency": 0.9059,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -602,30 +603,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T22:03:30.177883Z"
+        "scored_at": "2026-12-24T03:17:17.973636Z"
       }
     },
     {
-      "story_id": "story_52e987aa9d86",
-      "title": "WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争",
-      "url": "https://www.aibase.com/news/33073",
-      "primary_url": "https://www.aibase.com/news/33073",
+      "story_id": "story_4e84b44bf2dc",
+      "title": "Seedance2.6与2.6flash 上线即梦:480P 低至0.025元/秒，高动态表现与指令遵循全面升级",
+      "url": "https://www.aibase.com/news/33075",
+      "primary_url": "https://www.aibase.com/news/33075",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "292c7f45a27eaab8fb7973764a2c2941db452624",
-          "title": "WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争",
-          "title_zh": "WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争",
+          "id": "4b0bfe2d95f64a6c9206afa32b505ba1a86a9a87",
+          "title": "Seedance2.6与2.6flash 上线即梦:480P 低至0.025元/秒，高动态表现与指令遵循全面升级",
+          "title_zh": "Seedance2.6与2.6flash 上线即梦:480P 低至0.025元/秒，高动态表现与指令遵循全面升级",
           "title_en": null,
-          "title_original": "WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争",
+          "title_original": "Seedance2.6与2.6flash 上线即梦:480P 低至0.025元/秒，高动态表现与指令遵循全面升级",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33073",
+          "url": "https://www.aibase.com/news/33075",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T12:17:17.831121Z"
+          "published_at": "2026-12-24T03:13:39.720478Z"
         }
       ],
       "source_count": 1,
@@ -634,48 +635,49 @@
       ],
       "items": [
         {
-          "id": "292c7f45a27eaab8fb7973764a2c2941db452624",
-          "title": "WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争",
-          "title_zh": "WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争",
+          "id": "4b0bfe2d95f64a6c9206afa32b505ba1a86a9a87",
+          "title": "Seedance2.6与2.6flash 上线即梦:480P 低至0.025元/秒，高动态表现与指令遵循全面升级",
+          "title_zh": "Seedance2.6与2.6flash 上线即梦:480P 低至0.025元/秒，高动态表现与指令遵循全面升级",
           "title_en": null,
-          "title_original": "WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争",
+          "title_original": "Seedance2.6与2.6flash 上线即梦:480P 低至0.025元/秒，高动态表现与指令遵循全面升级",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33073",
+          "url": "https://www.aibase.com/news/33075",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T12:17:17.831121Z"
+          "published_at": "2026-12-24T03:13:39.720478Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7441,
-      "importance": 0.7441,
-      "importance_score": 0.7441,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8697,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-23T12:17:17.831121Z",
-      "latest_at": "2026-12-23T12:17:17.831121Z",
+      "earliest_at": "2026-12-24T03:13:39.720478Z",
+      "latest_at": "2026-12-24T03:13:39.720478Z",
       "primary_item": {
-        "id": "292c7f45a27eaab8fb7973764a2c2941db452624",
-        "title": "WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争",
-        "title_zh": "WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争",
+        "id": "4b0bfe2d95f64a6c9206afa32b505ba1a86a9a87",
+        "title": "Seedance2.6与2.6flash 上线即梦:480P 低至0.025元/秒，高动态表现与指令遵循全面升级",
+        "title_zh": "Seedance2.6与2.6flash 上线即梦:480P 低至0.025元/秒，高动态表现与指令遵循全面升级",
         "title_en": null,
-        "title_original": "WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争",
+        "title_original": "Seedance2.6与2.6flash 上线即梦:480P 低至0.025元/秒，高动态表现与指令遵循全面升级",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33073",
+        "url": "https://www.aibase.com/news/33075",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -683,30 +685,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T22:03:30.177883Z"
+        "scored_at": "2026-12-24T03:17:17.973636Z"
       }
     },
     {
-      "story_id": "story_ed8a68f0e570",
-      "title": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
-      "url": "https://www.aibase.com/news/33069",
-      "primary_url": "https://www.aibase.com/news/33069",
+      "story_id": "story_db7186e3b4dd",
+      "title": "上线不到一年退场！腾讯 QClaw 微信 AI 助手今日停运",
+      "url": "https://www.aibase.com/news/33083",
+      "primary_url": "https://www.aibase.com/news/33083",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "295ecdf1fbb780144368b39eb7189c3617215fcd",
-          "title": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
-          "title_zh": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
+          "id": "b357478fafde00b43a4c2a0e4e7963e2e93a3f7b",
+          "title": "上线不到一年退场！腾讯 QClaw 微信 AI 助手今日停运",
+          "title_zh": "上线不到一年退场！腾讯 QClaw 微信 AI 助手今日停运",
           "title_en": null,
-          "title_original": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
+          "title_original": "上线不到一年退场！腾讯 QClaw 微信 AI 助手今日停运",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33069",
+          "url": "https://www.aibase.com/news/33083",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T12:17:17.831121Z"
+          "published_at": "2026-12-24T03:13:39.720478Z"
         }
       ],
       "source_count": 1,
@@ -715,48 +717,49 @@
       ],
       "items": [
         {
-          "id": "295ecdf1fbb780144368b39eb7189c3617215fcd",
-          "title": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
-          "title_zh": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
+          "id": "b357478fafde00b43a4c2a0e4e7963e2e93a3f7b",
+          "title": "上线不到一年退场！腾讯 QClaw 微信 AI 助手今日停运",
+          "title_zh": "上线不到一年退场！腾讯 QClaw 微信 AI 助手今日停运",
           "title_en": null,
-          "title_original": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
+          "title_original": "上线不到一年退场！腾讯 QClaw 微信 AI 助手今日停运",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33069",
+          "url": "https://www.aibase.com/news/33083",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T12:17:17.831121Z"
+          "published_at": "2026-12-24T03:13:39.720478Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7441,
-      "importance": 0.7441,
-      "importance_score": 0.7441,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8697,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-23T12:17:17.831121Z",
-      "latest_at": "2026-12-23T12:17:17.831121Z",
+      "earliest_at": "2026-12-24T03:13:39.720478Z",
+      "latest_at": "2026-12-24T03:13:39.720478Z",
       "primary_item": {
-        "id": "295ecdf1fbb780144368b39eb7189c3617215fcd",
-        "title": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
-        "title_zh": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
+        "id": "b357478fafde00b43a4c2a0e4e7963e2e93a3f7b",
+        "title": "上线不到一年退场！腾讯 QClaw 微信 AI 助手今日停运",
+        "title_zh": "上线不到一年退场！腾讯 QClaw 微信 AI 助手今日停运",
         "title_en": null,
-        "title_original": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
+        "title_original": "上线不到一年退场！腾讯 QClaw 微信 AI 助手今日停运",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33069",
+        "url": "https://www.aibase.com/news/33083",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -764,30 +767,169 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T22:03:30.177883Z"
+        "scored_at": "2026-12-24T03:17:17.973636Z"
       }
     },
     {
-      "story_id": "story_647cf90b6c83",
-      "title": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
-      "url": "https://www.aibase.com/news/33066",
-      "primary_url": "https://www.aibase.com/news/33066",
+      "story_id": "story_c42a45a4ad4f",
+      "title": "AI Agent 沙箱：Firecracker 与 GVisor 对比",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "primary_url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "source": "e2b.dev",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "17a6b366fd1c52dc986766d83ec067a8081f45cd",
+          "title": "AI Agent 沙箱：Firecracker 与 GVisor 对比",
+          "title_zh": "AI Agent 沙箱：Firecracker 与 GVisor 对比",
+          "title_en": null,
+          "title_original": "AI Agent 沙箱：Firecracker 与 GVisor 对比",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+          "source": "e2b.dev",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-24T00:32:04.478000Z"
+        },
+        {
+          "id": "0f5821684ea2fa5400d6cee0ceb8d0b381bc4423",
+          "title": "AI Agent 沙箱：Firecracker 与 GVisor 对比 / Firecracker vs. GVisor for AI Agent Sandboxes",
+          "title_zh": "AI Agent 沙箱：Firecracker 与 GVisor 对比",
+          "title_en": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "title_original": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T19:56:25Z"
+        },
+        {
+          "id": "a0448f96fd05b5bee0820c8f535978d14ea9d306",
+          "title": "AI 代理沙箱的 Firecracker 与 GVisor / Firecracker vs. GVisor for AI Agent Sandboxes",
+          "title_zh": "AI 代理沙箱的 Firecracker 与 GVisor",
+          "title_en": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "title_original": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51028083",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T19:56:25Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "e2b.dev",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "17a6b366fd1c52dc986766d83ec067a8081f45cd",
+          "title": "AI Agent 沙箱：Firecracker 与 GVisor 对比",
+          "title_zh": "AI Agent 沙箱：Firecracker 与 GVisor 对比",
+          "title_en": null,
+          "title_original": "AI Agent 沙箱：Firecracker 与 GVisor 对比",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+          "source": "e2b.dev",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-24T00:32:04.478000Z"
+        },
+        {
+          "id": "0f5821684ea2fa5400d6cee0ceb8d0b381bc4423",
+          "title": "AI Agent 沙箱：Firecracker 与 GVisor 对比 / Firecracker vs. GVisor for AI Agent Sandboxes",
+          "title_zh": "AI Agent 沙箱：Firecracker 与 GVisor 对比",
+          "title_en": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "title_original": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T19:56:25Z"
+        },
+        {
+          "id": "a0448f96fd05b5bee0820c8f535978d14ea9d306",
+          "title": "AI 代理沙箱的 Firecracker 与 GVisor / Firecracker vs. GVisor for AI Agent Sandboxes",
+          "title_zh": "AI 代理沙箱的 Firecracker 与 GVisor",
+          "title_en": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "title_original": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51028083",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T19:56:25Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5639,
+      "importance": 0.5639,
+      "importance_score": 0.5639,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9619,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T19:56:25Z",
+      "latest_at": "2026-12-24T00:32:04.478000Z",
+      "primary_item": {
+        "id": "17a6b366fd1c52dc986766d83ec067a8081f45cd",
+        "title": "AI Agent 沙箱：Firecracker 与 GVisor 对比",
+        "title_zh": "AI Agent 沙箱：Firecracker 与 GVisor 对比",
+        "title_en": null,
+        "title_original": "AI Agent 沙箱：Firecracker 与 GVisor 对比",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+        "source": "e2b.dev",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-24T03:17:17.973636Z"
+      }
+    },
+    {
+      "story_id": "story_f308c08b7aa3",
+      "title": "不写字直接玩游戏！商汤开源多模态模型 SenseNova-Decision-4B，8GB 显卡可跑",
+      "url": "https://www.aibase.com/news/33082",
+      "primary_url": "https://www.aibase.com/news/33082",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "2e21be713a3d6661a173ad8a59e7d9f724d173b5",
-          "title": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
-          "title_zh": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
+          "id": "82b4d9bdcfc97b46b00574c76a96d7ba7c9220b5",
+          "title": "不写字直接玩游戏！商汤开源多模态模型 SenseNova-Decision-4B，8GB 显卡可跑",
+          "title_zh": "不写字直接玩游戏！商汤开源多模态模型 SenseNova-Decision-4B，8GB 显卡可跑",
           "title_en": null,
-          "title_original": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
+          "title_original": "不写字直接玩游戏！商汤开源多模态模型 SenseNova-Decision-4B，8GB 显卡可跑",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33066",
+          "url": "https://www.aibase.com/news/33082",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T12:17:17.831121Z"
+          "published_at": "2026-12-24T03:13:39.720478Z"
         }
       ],
       "source_count": 1,
@@ -796,48 +938,49 @@
       ],
       "items": [
         {
-          "id": "2e21be713a3d6661a173ad8a59e7d9f724d173b5",
-          "title": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
-          "title_zh": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
+          "id": "82b4d9bdcfc97b46b00574c76a96d7ba7c9220b5",
+          "title": "不写字直接玩游戏！商汤开源多模态模型 SenseNova-Decision-4B，8GB 显卡可跑",
+          "title_zh": "不写字直接玩游戏！商汤开源多模态模型 SenseNova-Decision-4B，8GB 显卡可跑",
           "title_en": null,
-          "title_original": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
+          "title_original": "不写字直接玩游戏！商汤开源多模态模型 SenseNova-Decision-4B，8GB 显卡可跑",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33066",
+          "url": "https://www.aibase.com/news/33082",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T12:17:17.831121Z"
+          "published_at": "2026-12-24T03:13:39.720478Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7441,
-      "importance": 0.7441,
-      "importance_score": 0.7441,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8697,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-23T12:17:17.831121Z",
-      "latest_at": "2026-12-23T12:17:17.831121Z",
+      "earliest_at": "2026-12-24T03:13:39.720478Z",
+      "latest_at": "2026-12-24T03:13:39.720478Z",
       "primary_item": {
-        "id": "2e21be713a3d6661a173ad8a59e7d9f724d173b5",
-        "title": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
-        "title_zh": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
+        "id": "82b4d9bdcfc97b46b00574c76a96d7ba7c9220b5",
+        "title": "不写字直接玩游戏！商汤开源多模态模型 SenseNova-Decision-4B，8GB 显卡可跑",
+        "title_zh": "不写字直接玩游戏！商汤开源多模态模型 SenseNova-Decision-4B，8GB 显卡可跑",
         "title_en": null,
-        "title_original": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
+        "title_original": "不写字直接玩游戏！商汤开源多模态模型 SenseNova-Decision-4B，8GB 显卡可跑",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33066",
+        "url": "https://www.aibase.com/news/33082",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -845,7 +988,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T22:03:30.177883Z"
+        "scored_at": "2026-12-24T03:17:17.973636Z"
       }
     },
     {
@@ -951,15 +1094,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5678,
-      "importance": 0.5678,
-      "importance_score": 0.5678,
+      "score": 0.5548,
+      "importance": 0.5548,
+      "importance_score": 0.5548,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9834,
+        "recency": 0.9113,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -984,7 +1127,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T22:03:30.177883Z"
+        "scored_at": "2026-12-24T03:17:17.973636Z"
       }
     },
     {
@@ -1090,15 +1233,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5664,
-      "importance": 0.5664,
-      "importance_score": 0.5664,
+      "score": 0.5536,
+      "importance": 0.5536,
+      "importance_score": 0.5536,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9758,
+        "recency": 0.9043,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1123,7 +1266,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T22:03:30.177883Z"
+        "scored_at": "2026-12-24T03:17:17.973636Z"
       }
     },
     {
@@ -1229,15 +1372,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5651,
-      "importance": 0.5651,
-      "importance_score": 0.5651,
+      "score": 0.5523,
+      "importance": 0.5523,
+      "importance_score": 0.5523,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9683,
+        "recency": 0.8973,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1262,88 +1405,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T22:03:30.177883Z"
-      }
-    },
-    {
-      "story_id": "story_de2e2e9c603f",
-      "title": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
-      "url": "https://www.aibase.com/news/33067",
-      "primary_url": "https://www.aibase.com/news/33067",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "4715a42f3803aca832db2d5155020096dff34b5e",
-          "title": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
-          "title_zh": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
-          "title_en": null,
-          "title_original": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33067",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-23T12:17:17.831121Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "4715a42f3803aca832db2d5155020096dff34b5e",
-          "title": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
-          "title_zh": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
-          "title_en": null,
-          "title_original": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33067",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-23T12:17:17.831121Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7441,
-      "importance": 0.7441,
-      "importance_score": 0.7441,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8697,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-23T12:17:17.831121Z",
-      "latest_at": "2026-12-23T12:17:17.831121Z",
-      "primary_item": {
-        "id": "4715a42f3803aca832db2d5155020096dff34b5e",
-        "title": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
-        "title_zh": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
-        "title_en": null,
-        "title_original": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33067",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-23T22:03:30.177883Z"
+        "scored_at": "2026-12-24T03:17:17.973636Z"
       }
     },
     {
@@ -1449,15 +1511,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.556,
-      "importance": 0.556,
-      "importance_score": 0.556,
+      "score": 0.5438,
+      "importance": 0.5438,
+      "importance_score": 0.5438,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9175,
+        "recency": 0.8503,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1482,7 +1544,117 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T22:03:30.177883Z"
+        "scored_at": "2026-12-24T03:17:17.973636Z"
+      }
+    },
+    {
+      "story_id": "story_2d4fe10ca84e",
+      "title": "Neon 与 Opus：我们测量了基准测试无法告诉你的东西",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "primary_url": "https://devin.ai/blog/neon-vs-opus",
+      "source": "devin.ai",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "0cd3f98bd8658503c3b10a99c3323b99ce3fa2b2",
+          "title": "Neon 与 Opus：我们测量了基准测试无法告诉你的东西",
+          "title_zh": "Neon 与 Opus：我们测量了基准测试无法告诉你的东西",
+          "title_en": null,
+          "title_original": "Neon 与 Opus：我们测量了基准测试无法告诉你的东西",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://devin.ai/blog/neon-vs-opus",
+          "source": "devin.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-24T02:23:42.676000Z"
+        },
+        {
+          "id": "9fa536df69659bf3f4bfdca359ef160de0116d91",
+          "title": "Neon 与 Opus：我们测量了基准测试无法告诉你的东西 / Neon vs. Opus: we measured what benchmarks can't tell you",
+          "title_zh": "Neon 与 Opus：我们测量了基准测试无法告诉你的东西",
+          "title_en": "Neon vs. Opus: we measured what benchmarks can't tell you",
+          "title_original": "Neon vs. Opus: we measured what benchmarks can't tell you",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://devin.ai/blog/neon-vs-opus",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T23:51:07Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "devin.ai"
+      ],
+      "items": [
+        {
+          "id": "0cd3f98bd8658503c3b10a99c3323b99ce3fa2b2",
+          "title": "Neon 与 Opus：我们测量了基准测试无法告诉你的东西",
+          "title_zh": "Neon 与 Opus：我们测量了基准测试无法告诉你的东西",
+          "title_en": null,
+          "title_original": "Neon 与 Opus：我们测量了基准测试无法告诉你的东西",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://devin.ai/blog/neon-vs-opus",
+          "source": "devin.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-24T02:23:42.676000Z"
+        },
+        {
+          "id": "9fa536df69659bf3f4bfdca359ef160de0116d91",
+          "title": "Neon 与 Opus：我们测量了基准测试无法告诉你的东西 / Neon vs. Opus: we measured what benchmarks can't tell you",
+          "title_zh": "Neon 与 Opus：我们测量了基准测试无法告诉你的东西",
+          "title_en": "Neon vs. Opus: we measured what benchmarks can't tell you",
+          "title_original": "Neon vs. Opus: we measured what benchmarks can't tell you",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://devin.ai/blog/neon-vs-opus",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T23:51:07Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5436,
+      "importance": 0.5436,
+      "importance_score": 0.5436,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9881,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T23:51:07Z",
+      "latest_at": "2026-12-24T02:23:42.676000Z",
+      "primary_item": {
+        "id": "0cd3f98bd8658503c3b10a99c3323b99ce3fa2b2",
+        "title": "Neon 与 Opus：我们测量了基准测试无法告诉你的东西",
+        "title_zh": "Neon 与 Opus：我们测量了基准测试无法告诉你的东西",
+        "title_en": null,
+        "title_original": "Neon 与 Opus：我们测量了基准测试无法告诉你的东西",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://devin.ai/blog/neon-vs-opus",
+        "source": "devin.ai",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-24T03:17:17.973636Z"
       }
     },
     {
@@ -1588,15 +1760,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5541,
-      "importance": 0.5541,
-      "importance_score": 0.5541,
+      "score": 0.5421,
+      "importance": 0.5421,
+      "importance_score": 0.5421,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9072,
+        "recency": 0.8407,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1621,7 +1793,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T22:03:30.177883Z"
+        "scored_at": "2026-12-24T03:17:17.973636Z"
       }
     },
     {
@@ -1698,15 +1870,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5449,
-      "importance": 0.5449,
-      "importance_score": 0.5449,
+      "score": 0.5317,
+      "importance": 0.5317,
+      "importance_score": 0.5317,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9948,
+        "recency": 0.9219,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1731,117 +1903,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T22:03:30.177883Z"
-      }
-    },
-    {
-      "story_id": "story_c42a45a4ad4f",
-      "title": "AI 代理沙箱的 Firecracker 与 GVisor / Firecracker vs. GVisor for AI Agent Sandboxes",
-      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "primary_url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "0f5821684ea2fa5400d6cee0ceb8d0b381bc4423",
-          "title": "AI 代理沙箱的 Firecracker 与 GVisor / Firecracker vs. GVisor for AI Agent Sandboxes",
-          "title_zh": "AI 代理沙箱的 Firecracker 与 GVisor",
-          "title_en": "Firecracker vs. GVisor for AI Agent Sandboxes",
-          "title_original": "Firecracker vs. GVisor for AI Agent Sandboxes",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-23T19:56:25Z"
-        },
-        {
-          "id": "a0448f96fd05b5bee0820c8f535978d14ea9d306",
-          "title": "AI 代理沙箱的 Firecracker 与 GVisor / Firecracker vs. GVisor for AI Agent Sandboxes",
-          "title_zh": "AI 代理沙箱的 Firecracker 与 GVisor",
-          "title_en": "Firecracker vs. GVisor for AI Agent Sandboxes",
-          "title_original": "Firecracker vs. GVisor for AI Agent Sandboxes",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51028083",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-23T19:56:25Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "0f5821684ea2fa5400d6cee0ceb8d0b381bc4423",
-          "title": "AI 代理沙箱的 Firecracker 与 GVisor / Firecracker vs. GVisor for AI Agent Sandboxes",
-          "title_zh": "AI 代理沙箱的 Firecracker 与 GVisor",
-          "title_en": "Firecracker vs. GVisor for AI Agent Sandboxes",
-          "title_original": "Firecracker vs. GVisor for AI Agent Sandboxes",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-23T19:56:25Z"
-        },
-        {
-          "id": "a0448f96fd05b5bee0820c8f535978d14ea9d306",
-          "title": "AI 代理沙箱的 Firecracker 与 GVisor / Firecracker vs. GVisor for AI Agent Sandboxes",
-          "title_zh": "AI 代理沙箱的 Firecracker 与 GVisor",
-          "title_en": "Firecracker vs. GVisor for AI Agent Sandboxes",
-          "title_original": "Firecracker vs. GVisor for AI Agent Sandboxes",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51028083",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-23T19:56:25Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5406,
-      "importance": 0.5406,
-      "importance_score": 0.5406,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9713,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-23T19:56:25Z",
-      "latest_at": "2026-12-23T19:56:25Z",
-      "primary_item": {
-        "id": "0f5821684ea2fa5400d6cee0ceb8d0b381bc4423",
-        "title": "AI 代理沙箱的 Firecracker 与 GVisor / Firecracker vs. GVisor for AI Agent Sandboxes",
-        "title_zh": "AI 代理沙箱的 Firecracker 与 GVisor",
-        "title_en": "Firecracker vs. GVisor for AI Agent Sandboxes",
-        "title_original": "Firecracker vs. GVisor for AI Agent Sandboxes",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-23T22:03:30.177883Z"
+        "scored_at": "2026-12-24T03:17:17.973636Z"
       }
     },
     {
@@ -1947,15 +2009,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5396,
-      "importance": 0.5396,
-      "importance_score": 0.5396,
+      "score": 0.5287,
+      "importance": 0.5287,
+      "importance_score": 0.5287,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8269,
+        "recency": 0.7663,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1980,117 +2042,89 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T22:03:30.177883Z"
+        "scored_at": "2026-12-24T03:17:17.973636Z"
       }
     },
     {
-      "story_id": "story_40d0ffd88c52",
-      "title": "GLM-5.4 权重已发布",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "primary_url": "https://huggingface.co/zai-org/GLM-5.4",
-      "source": "huggingface.co",
-      "source_name": "Buzzing",
+      "story_id": "story_c0dec872628e",
+      "title": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
+      "url": "https://www.aibase.com/news/33084",
+      "primary_url": "https://www.aibase.com/news/33084",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "29b6ad6524290d8ca8e4607e2ca63502ab0fd80e",
-          "title": "GLM-5.4 权重已发布",
-          "title_zh": "GLM-5.4 权重已发布",
+          "id": "558f89a12c0a31d0949d4c843c182bb7b408ce9f",
+          "title": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
+          "title_zh": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
           "title_en": null,
-          "title_original": "GLM-5.4 权重已发布",
+          "title_original": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/zai-org/GLM-5.4",
-          "source": "huggingface.co",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-23T15:59:42.479000Z"
-        },
-        {
-          "id": "78d36876a510be7c9b527317aafe8b19b5d8e596",
-          "title": "GLM-5.4 权重已发布 / GLM-5.4 Weights Released",
-          "title_zh": "GLM-5.4 权重已发布",
-          "title_en": "GLM-5.4 Weights Released",
-          "title_original": "GLM-5.4 Weights Released",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/zai-org/GLM-5.4",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-23T14:42:01Z"
+          "url": "https://www.aibase.com/news/33084",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T03:13:39.720478Z"
         }
       ],
-      "source_count": 2,
+      "source_count": 1,
       "source_names": [
-        "Hacker News",
-        "huggingface.co"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "29b6ad6524290d8ca8e4607e2ca63502ab0fd80e",
-          "title": "GLM-5.4 权重已发布",
-          "title_zh": "GLM-5.4 权重已发布",
+          "id": "558f89a12c0a31d0949d4c843c182bb7b408ce9f",
+          "title": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
+          "title_zh": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
           "title_en": null,
-          "title_original": "GLM-5.4 权重已发布",
+          "title_original": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/zai-org/GLM-5.4",
-          "source": "huggingface.co",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-23T15:59:42.479000Z"
-        },
-        {
-          "id": "78d36876a510be7c9b527317aafe8b19b5d8e596",
-          "title": "GLM-5.4 权重已发布 / GLM-5.4 Weights Released",
-          "title_zh": "GLM-5.4 权重已发布",
-          "title_en": "GLM-5.4 Weights Released",
-          "title_original": "GLM-5.4 Weights Released",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/zai-org/GLM-5.4",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-23T14:42:01Z"
+          "url": "https://www.aibase.com/news/33084",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T03:13:39.720478Z"
         }
       ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.531,
-      "importance": 0.531,
-      "importance_score": 0.531,
-      "importance_label": "值得关注",
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
       "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9175,
-        "story_heat": 0.25
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
       },
-      "category": "watch",
+      "category": "industry",
       "reasons": [
-        "multi_source"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-23T14:42:01Z",
-      "latest_at": "2026-12-23T15:59:42.479000Z",
+      "earliest_at": "2026-12-24T03:13:39.720478Z",
+      "latest_at": "2026-12-24T03:13:39.720478Z",
       "primary_item": {
-        "id": "29b6ad6524290d8ca8e4607e2ca63502ab0fd80e",
-        "title": "GLM-5.4 权重已发布",
-        "title_zh": "GLM-5.4 权重已发布",
+        "id": "558f89a12c0a31d0949d4c843c182bb7b408ce9f",
+        "title": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
+        "title_zh": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
         "title_en": null,
-        "title_original": "GLM-5.4 权重已发布",
+        "title_original": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://huggingface.co/zai-org/GLM-5.4",
-        "source": "huggingface.co",
-        "source_name": "Buzzing"
+        "url": "https://www.aibase.com/news/33084",
+        "source": "AIbase",
+        "source_name": "AIbase"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T22:03:30.177883Z"
+        "scored_at": "2026-12-24T03:17:17.973636Z"
       }
     }
   ]
